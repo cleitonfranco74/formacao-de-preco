@@ -43,20 +43,6 @@ SENHAS = os.path.join(RAIZ, "senhas_gabaritos.json")
 
 # id da seção do exercício -> gabarito .docx correspondente
 PROTEGER = {
-    "usina-milho-ouro-bioenergia-p1": "Usina_Milho_Ouro_Custos_MC_Gabarito.docx",
-    "usina-milho-ouro-bioenergia-p2": "Usina_Milho_Ouro_Custeio_Absorcao_Gabarito.docx",
-    "confeccoes-serra-do-cerrado-p1": "Confeccoes_Serra_do_Cerrado_Custos_MC_Gabarito.docx",
-    "confeccoes-serra-do-cerrado-p2": "Confeccoes_Serra_do_Cerrado_Custeio_Absorcao_Gabarito.docx",
-    "metalurgica-portal-do-cerrado-p1": "Metalurgica_Portal_do_Cerrado_Custos_MC_Gabarito.docx",
-    "panificadora-trigo-dourado-p1": "Panificadora_Trigo_Dourado_Custos_MC_Gabarito.docx",
-    "panificadora-trigo-dourado-p2": "Panificadora_Trigo_Dourado_Custeio_Absorcao_Gabarito.docx",
-    "plasticos-vale-do-teles-pires-p1": "Plasticos_Vale_do_Teles_Pires_Custos_MC_Gabarito.docx",
-    "plasticos-vale-do-teles-pires-p2": "Plasticos_Vale_do_Teles_Pires_Custeio_Absorcao_Gabarito.docx",
-    "agropecuaria-celeiro-do-nortao-p2": "Agropecuaria_Celeiro_do_Nortao_Custeio_Absorcao_Gabarito.docx",
-    "racoes-vale-do-arinos-p2": "Racoes_Vale_do_Arinos_Custeio_Absorcao_Gabarito.docx",
-    "laticinios-nortao-p3": "Laticinios_Nortao_Formacao_Precos_Gabarito.docx",
-    "moveis-portal-da-amazonia-p3": "Moveis_Portal_da_Amazonia_Formacao_Precos_Gabarito.docx",
-    "racoes-cerrado-forte-p3": "Racoes_Cerrado_Forte_Formacao_Precos_Gabarito.docx",
     "agropecuaria-vale-do-juruena-p3": "Agropecuaria_Vale_do_Juruena_Formacao_Precos_Gabarito.docx",
     "confeccoes-serra-do-cerrado-p3": "Confeccoes_Serra_do_Cerrado_Estagflacao_Formacao_Precos_Gabarito.docx",
 }
